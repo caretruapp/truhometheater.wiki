@@ -1,4 +1,4 @@
-Welcome to the SPMC wiki!
+Welcome to the TruHomeTheater wiki!
 
 == FAQ ==
 * [[Recommended video settings for Android devices (other than Nvidia Shield)]]
